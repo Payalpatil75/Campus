@@ -103,8 +103,3 @@ CampusConnect/
 - Student Communication Module
 - Study Material Upload and Download
 
-
-
-**Developed by:** Payal Patil
-
-**Project:** CampusConnect – Smart Campus Management & Student Collaboration Platform
